@@ -1,0 +1,69 @@
+id	en
+exe:0446a0	ERROR: Animation format
+exe:0446c4	is not set correctly
+exe:0446e0	No.0 THE FOOL
+exe:0446fc	 Curiosity +10
+exe:044710	 Stamina +5
+exe:044724	No.1 THE MAGICIAN
+exe:044748	 Magic +15
+exe:04475a	 Intellect -5
+exe:04476c	No.2 THE HIGH PRIESTESS
+exe:04479c	 Intellect +15
+exe:0447ae	 Stamina -5
+exe:0447c0	No.3 THE EMPRESS
+exe:0447e2	 Magic +15
+exe:0447f4	 Dexterity -5
+exe:044806	No.4 THE EMPEROR
+exe:044828	 Charm +15
+exe:04483c	 Curiosity -5
+exe:044850	No.5 THE HIEROPHANT
+exe:044878	 Intellect +10
+exe:04488a	 Affection +5
+exe:04489c	No.6 THE LOVERS
+exe:0448bc	 Affection +15
+exe:0448ce	 Magic -5
+exe:0448e0	No.7 THE CHARIOT
+exe:044902	 Stamina +10
+exe:044914	 Charm +5
+exe:044926	No.8 JUSTICE
+exe:044948	 Curiosity +15
+exe:04495c	 Magic -5
+exe:044970	No.9 THE HERMIT
+exe:044990	 Intellect +10
+exe:0449a2	 Magic +5
+exe:0449b4	No.10 WHEEL OF FORTUNE
+exe:0449e2	 Magic +10
+exe:0449f4	 Charm +5
+exe:044a06	No.11 STRENGTH
+exe:044a24	 Stamina +15
+exe:044a36	 Intellect -5
+exe:044a48	No.12 THE HANGED MAN
+exe:044a72	 Expression +10
+exe:044a86	 Dexterity -5
+exe:044a9a	No.13 DEATH
+exe:044ab2	 Expression +15
+exe:044ac6	 Affection -5
+exe:044ada	No.14 TEMPERANCE
+exe:044afc	 Dexterity +10
+exe:044b10	 Curiosity +5
+exe:044b24	No.15 THE DEVIL
+exe:044b44	 Charm +10
+exe:044b58	 Expression +5
+exe:044b6c	No.16 THE TOWER
+exe:044b8c	 Dexterity +15
+exe:044b9e	 Charm -5
+exe:044bb0	No.17 THE STAR
+exe:044bce	 Stamina +10
+exe:044be0	 Dexterity +5
+exe:044bf2	No.18 THE MOON
+exe:044c10	 Charm +15
+exe:044c24	 Expression -5
+exe:044c38	No.19 THE SUN
+exe:044c54	 Intellect +10
+exe:044c66	 Affection +5
+exe:044c78	No.20 JUDGEMENT
+exe:044c98	 Affection +10
+exe:044caa	 Intellect +5
+exe:044cbc	No.21 THE WORLD
+exe:044cdc	 Magic +15
+exe:044cee	 Affection -5

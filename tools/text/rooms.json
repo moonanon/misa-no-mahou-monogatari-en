@@ -1,0 +1,972 @@
+{
+"exe:000d9c": {
+"room": 263,
+"why": "window",
+"run": "playall-page-schedule"
+},
+"exe:03ff70": {
+"room": 98,
+"why": "next text at x 180",
+"run": "playall-battle-0"
+},
+"exe:03ff7e": {
+"room": 98,
+"why": "next text at x 180",
+"run": "playall-battle-0"
+},
+"exe:03ff8c": {
+"room": 126,
+"why": "next number at x 208",
+"run": "playall-ending-00"
+},
+"exe:03ff9a": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffa8": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffb6": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffc4": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffd2": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffe0": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03ffee": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:03fffc": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:04000a": {
+"room": 126,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:040018": {
+"room": 126,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:040028": {
+"room": 226,
+"why": "window",
+"run": "playall-event-I00-21"
+},
+"exe:040032": {
+"room": 226,
+"why": "window",
+"run": "playall-event-I00-21"
+},
+"exe:040040": {
+"room": 226,
+"why": "window",
+"run": "playall-event-I00-21"
+},
+"exe:04004c": {
+"room": 226,
+"why": "window",
+"run": "playall-event-I00-21"
+},
+"exe:040058": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:040064": {
+"room": 226,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:043898": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I00-21"
+},
+"exe:04389e": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I05-22"
+},
+"exe:0438b4": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-birthday"
+},
+"exe:0438fe": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-birthday"
+},
+"exe:04390c": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I00-21"
+},
+"exe:043920": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I01-23"
+},
+"exe:043930": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I06-11"
+},
+"exe:0439ca": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I02-19"
+},
+"exe:043a66": {
+"room": 90,
+"why": "next text at x 148",
+"run": "playall-event-I05-22"
+},
+"exe:043b54": {
+"room": 34,
+"why": "next text at x 148",
+"run": "playall-birthday"
+},
+"exe:050afc": {
+"room": 360,
+"why": "screen edge",
+"run": "playall-page-load"
+},
+"exe:050b18": {
+"room": 392,
+"why": "screen edge",
+"run": "playall-page-load"
+},
+"exe:050c34": {
+"room": 424,
+"why": "screen edge",
+"run": "playall-page-save"
+},
+"exe:050c58": {
+"room": 360,
+"why": "screen edge",
+"run": "playall-page-save"
+},
+"exe:050d28": {
+"room": 328,
+"why": "screen edge",
+"run": "playall-page-load"
+},
+"exe:050d88": {
+"room": 94,
+"why": "next text at x 176",
+"run": "playall-page-save"
+},
+"exe:050d8c": {
+"room": 94,
+"why": "next text at x 176",
+"run": "playall-page-save"
+},
+"exe:050d90": {
+"room": 94,
+"why": "next text at x 176",
+"run": "playall-page-save"
+},
+"exe:050d94": {
+"room": 94,
+"why": "next text at x 176",
+"run": "playall-page-save"
+},
+"exe:050d98": {
+"room": 94,
+"why": "next text at x 176",
+"run": "playall-page-save"
+},
+"exe:051130": {
+"room": 70,
+"why": "next text at x 136",
+"run": "playall-status"
+},
+"exe:051140": {
+"room": 322,
+"why": "window",
+"run": "playall-status"
+},
+"exe:051b1c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051b2c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051b3c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051b4c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051b5c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051b6c": {
+"room": 127,
+"why": "window",
+"run": "playall-page-load"
+},
+"exe:051f50": {
+"room": 182,
+"why": "window",
+"run": "playall-page-quit"
+},
+"exe:051f68": {
+"room": 118,
+"why": "window",
+"run": "playall-page-quit"
+},
+"exe:051f70": {
+"room": 118,
+"why": "window",
+"run": "playall-page-quit"
+},
+"exe:058e68": {
+"room": 10,
+"why": "next text at x 440",
+"run": "playall-birthday"
+},
+"exe:058e6c": {
+"room": 46,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058e70": {
+"room": 58,
+"why": "next text at x 428",
+"run": "playall-birthday"
+},
+"exe:058e74": {
+"room": 66,
+"why": "next text at x 128",
+"run": "playall-page-status"
+},
+"exe:058e7c": {
+"room": 10,
+"why": "next text at x 322",
+"run": "playall-birthday"
+},
+"exe:058e8a": {
+"room": 42,
+"why": "next text at x 416",
+"run": "playall-birthday"
+},
+"exe:058e96": {
+"room": 88,
+"why": "next text at x 360",
+"run": "playall-birthday"
+},
+"exe:058e9e": {
+"room": 248,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058eba": {
+"room": 248,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058ec6": {
+"room": 174,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058ed6": {
+"room": 110,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058ede": {
+"room": 110,
+"why": "window",
+"run": "playall-birthday"
+},
+"exe:058f1e": {
+"room": 74,
+"why": "window",
+"run": "playall-page-status"
+},
+"exe:0592e0": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:0592ea": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:0592f0": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:0592f6": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:0592fc": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:059302": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:059308": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:059310": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:059316": {
+"room": 70,
+"why": "next number at x 362",
+"run": "playall-page-status"
+},
+"exe:059478": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:05949e": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:0594d2": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:0594f4": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:05950a": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:05951e": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:05953c": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:059550": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:059572": {
+"room": 354,
+"why": "window",
+"run": "playall-page-settings-rows"
+},
+"exe:0595a0": {
+"room": 186,
+"why": "next text at x 246",
+"run": "playall-page-settings"
+},
+"exe:0595b4": {
+"room": 186,
+"why": "next text at x 246",
+"run": "playall-page-settings"
+},
+"exe:0595c8": {
+"room": 186,
+"why": "next text at x 246",
+"run": "playall-page-settings"
+},
+"exe:0595d8": {
+"room": 186,
+"why": "next text at x 246",
+"run": "playall-page-settings"
+},
+"exe:0595ec": {
+"room": 422,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:0595fc": {
+"room": 422,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:05960c": {
+"room": 234,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:059620": {
+"room": 234,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:059634": {
+"room": 234,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:059648": {
+"room": 234,
+"why": "window",
+"run": "playall-page-settings"
+},
+"exe:05a3f4": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a3fc": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a412": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a426": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a43c": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a44e": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a466": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a47a": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a494": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a4aa": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a4c0": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a4e0": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a4fa": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a510": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a52a": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a54a": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a562": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a578": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a590": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a5b4": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a5cc": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a5e2": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a5fc": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a614": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05a62c": {
+"room": 496,
+"why": "screen edge",
+"run": "playall-ending-00"
+},
+"exe:05bbf8": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bc10": {
+"room": 190,
+"why": "next text at x 224",
+"run": "playall-battle-0"
+},
+"exe:05bc28": {
+"room": 76,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bc34": {
+"room": 68,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bc60": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05bca8": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05bcc4": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05bce0": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05bce8": {
+"room": 236,
+"why": "next text at x 286",
+"run": "playall-battle-2"
+},
+"exe:05bd00": {
+"room": 188,
+"why": "next text at x 286",
+"run": "playall-battle-8"
+},
+"exe:05bd14": {
+"room": 217,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bd24": {
+"room": 217,
+"why": "window",
+"run": "playall-battle-4"
+},
+"exe:05bd34": {
+"room": 217,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bd54": {
+"room": 204,
+"why": "next text at x 286",
+"run": "playall-battle-0"
+},
+"exe:05bd68": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bd78": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05bd88": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05bd94": {
+"room": 93,
+"why": "window",
+"run": "playall-battle-8"
+},
+"exe:05bdac": {
+"room": 44,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05bdb0": {
+"room": 14,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bdb8": {
+"room": 14,
+"why": "next text at x 80",
+"run": "playall-battle-0"
+},
+"exe:05bdbc": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-0"
+},
+"exe:05bdc0": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-1"
+},
+"exe:05bdc4": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-1"
+},
+"exe:05bdc8": {
+"room": 14,
+"why": "next text at x 80",
+"run": "playall-battle-3"
+},
+"exe:05bdcc": {
+"room": 14,
+"why": "next text at x 80",
+"run": "playall-battle-1"
+},
+"exe:05bdd0": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-1"
+},
+"exe:05bdd4": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-6"
+},
+"exe:05bdd8": {
+"room": 14,
+"why": "next text at x 64",
+"run": "playall-battle-4"
+},
+"exe:05bddc": {
+"room": 14,
+"why": "next text at x 80",
+"run": "playall-battle-1"
+},
+"exe:05bde0": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bde8": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05be04": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05be18": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05be38": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05be68": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05be98": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05bec4": {
+"room": 104,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05c088": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05c1dc": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05c1f8": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-4"
+},
+"exe:05c214": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-0"
+},
+"exe:05c22c": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-4"
+},
+"exe:05c240": {
+"room": 62,
+"why": "next text at x 96",
+"run": "final-bt"
+},
+"exe:05c254": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05c268": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05c27c": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-1"
+},
+"exe:05c28c": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05c294": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05c2a4": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05c2c0": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05c2d8": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-2"
+},
+"exe:05c2ec": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05c2f8": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05c304": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05c324": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05c33c": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-3"
+},
+"exe:05c354": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05c360": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05c370": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05c388": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05c3b0": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-5"
+},
+"exe:05c3d4": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-6"
+},
+"exe:05c3e8": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-6"
+},
+"exe:05c400": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-6"
+},
+"exe:05c418": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-6"
+},
+"exe:05c42c": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-7"
+},
+"exe:05c448": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-7"
+},
+"exe:05c464": {
+"room": 268,
+"why": "window",
+"run": "playall-battle-7"
+},
+"exe:05c484": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-7"
+},
+"exe:05c4a4": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-8"
+},
+"exe:05c4ac": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-8"
+},
+"exe:05c4b8": {
+"room": 220,
+"why": "window",
+"run": "playall-battle-8"
+},
+"exe:05caa8": {
+"room": 133,
+"why": "window",
+"run": "playall-title"
+},
+"exe:05cab6": {
+"room": 133,
+"why": "window",
+"run": "playall-title"
+},
+"exe:05cad2": {
+"room": 133,
+"why": "window",
+"run": "playall-title"
+},
+"exe:05cae0": {
+"room": 20,
+"why": "screen edge",
+"run": "playall-title"
+}
+}

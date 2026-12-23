@@ -1,0 +1,280 @@
+id	en
+I05:0:0	Misa, did you hear? Ibara-san's debuting as an idol singer! There are even posters up in town.
+I05:0:1	What? No way! Ibara-san is debuting as a singer?!
+I05:0:2	It's true. The whole school can't talk about anything else!
+I05:0:3	Girls, I swear. One classmate debuts as a singer and they all start squealing and carrying on.
+I05:0:4	Okay, okay, everyone, quiet down, please. Take your seats.
+I05:1:0	Oh, Kanbara-san. I'm the talk of the school, I hear. How ordinary people do fuss.
+I05:1:1	Oh, but don't feel awkward now that I'm a celebrity. I'll go on being your friend, always.
+I05:1:2	You see, when it comes to that sort of thing, I'm far more generous than other people. Tee-hee.
+I05:1:3	Ha ha, gee, thanks a lot...
+I05:2:0	What's with that girl? Now that she's debuted, she's even more full of herself.
+I05:2:1	"I'll go on being your friend, always." Listen to her, acting like she's a big star already!!
+I05:2:2	Hey, Misa, what are you fuming about? So Shima Ibara's a celebrity. What's that to you?
+I05:2:3	Easy for you to say, but it's not like she's quitting school. "Oh, showbiz just keeps me so busy."
+I05:2:4	If I have to sit through her bragging every time she drops by school, I'll lose it!
+I05:2:5	Huh. Okay, I can see how that'd be a problem.
+I05:2:6	Don't just stand there being impressed. Think of some way to get me out of this.
+I05:2:7	Then why don't you just go into show business as an idol, too?
+I05:2:8	Go into... show business? Me?
+I05:2:9	Hey, don't get mad. I was only joking!
+I05:2:10	Show business, huh...
+I05:2:11	H-hey...
+I05:2:12	If I debut too, I won't have to care about that stuck-up snob's bragging anymore.
+I05:2:13	You can't be... You're not seriously thinking about it, are you, Misa?
+I05:2:14	All riiight, in that case, I'm breaking into show business too, right now!!
+I05:2:15	Oh, brother... How did it come to this?
+I05:2:16	Well, if it's come to this, fine. But if you're debuting, there's one condition.
+I05:2:17	You're supposed to be training to be a full-fledged magical girl! You can't neglect that.
+I05:2:18	So you only get to be an idol for about a year and a half. That's the deal. Got that?!
+I05:2:19	Fine, I get it already.
+I05:3:0	Good morning! I'm MISA, a new idol hopeful, starting today. Pleased to meet you all!
+I05:3:1	Ah, you're our new hopeful, MISA-kun! Give it your all for Kusunoki Productions!
+I05:3:2	Yes, I'll do my best! (Huh? Isn't he Honan's principal? Why's he running an agency?)
+I05:3:3	Well then, I'm counting on you!
+I05:4:0	So? What do you think, Misa?
+I05:4:1	Huh? Um, and you are?
+I05:4:2	Hey, come on. It's me, me! Philim, the fairy!
+I05:4:3	Whaaat?! No way! You can turn into a human?
+I05:4:4	Heh heh, sure. But I can only stay human for fifteen minutes.
+I05:4:5	What? Only fifteen minutes?
+I05:4:6	And once it wears off, I can't transform again for a while. But anyway, I'm your manager!
+I05:4:7	Hmm. A manager who only lasts fifteen minutes isn't much to count on.
+I05:5:0	Hello, everyone! Today we're coming to you live from the Idol Swim Meet!
+I05:5:1	Why, you! (Ugh... To think I'd run into Shima Ibara out of the blue, in a place like this.)
+I05:5:2	Grrr! (Hmph. This girl looks just like a girl I know, one I really can't stand. How infuriating.)
+I05:5:3	Oh my, haven't we met? Another new idol trying to make a name? Good luck with that. Tee-hee.
+I05:5:4	\nStamina +20\nFame +10
+I05:6:0	(Why do I have to do something like this?)
+I05:6:1	Hey, Philim! Was this seriously the only job there was?! I went into showbiz to be an idol!
+I05:6:2	Don't ask for too much right from the start.
+I05:6:3	Hello there! I'm Tsugumi!
+I05:6:4	And I'm Hitaki! We're Tsugumi & Hitaki, the hot new comedy duo! Pleased to meetcha!
+I05:6:5	What was with those two just now?
+I05:6:6	Who knows. Just some weird twins.
+I05:6:7	\nDexterity +20\nFame +5
+I05:6:8	Failed!\nStress +5
+I05:6:9	\nRooftop Mascot Show
+I05:7:0	Word is that fool Kusunoki has set up some "Kusunoki Productions" to go up against us.
+I05:7:1	Anyway, this agency is riding on you. I'm counting on you.
+I05:7:2	I know, President! Bring on any agency. With me here, this is Kiryuzaki Productions' era!
+I05:8:0	MISA's Magical Girl Hour! Takayuki-kun of Fujisawa, Kanagawa, writes: "I'm lovesick...
+I05:8:1	"Last summer I met a girl named so-and-so, but since she said she was moving, I've heard nothing."
+I05:8:2	Wow... that's kind of a serious one.
+I05:8:3	\nIntellect +10\nFame +10
+I05:8:4	Failed!\nStress +5\nFame -5
+I05:8:5	\nRadio Show Host
+I05:9:0	I see! So I wasn't human after all!!
+I05:9:1	Success!\nFame +15
+I05:9:2	Failed!\nStress +5\nFame -5
+I05:9:3	\nAnime Voice-Over
+I05:10:0	Huff, puff... The Seven Demons... What a terrifying enemy.
+I05:10:1	But I will never give up! No matter what mighty foes or bitter battles may await me!
+I05:10:2	Cuuut! Hold on, you're delivering that line all wrong!! Did you even read the script and understand it?
+I05:10:3	Um... I thought I read it pretty carefully.
+I05:10:4	Listen. In that line, a girl made into a cyborg gives up normal life to fight an evil syndicate.
+I05:10:5	So it needs a real air of tragedy. Show me the girl's conflicted heart! Understand?
+I05:10:6	Uh... an air of tragedy...
+I05:10:7	All right, that scene again!
+I05:10:8	But I will never give up! No matter what mighty foes or bitter battles may await me!
+I05:10:9	Cuuut!! No, that's not it! Don't you get it? Somebody bring me another girl. I'm sick of this one!!
+I05:10:10	Success!\nExpression +10\nFame +10
+I05:10:11	Failed!\nStress +10\nFame -5
+I05:10:12	\nSuperhero Show
+I05:11:0	Hi, we're SWAT, a new idol group from the Funnies Agency. And you are?
+I05:11:1	Oh, I'm MISA, from Kusunoki Productions. Nice to meet you.
+I05:11:2	I'm Yo, one of the members. Nice to meet you.
+I05:11:3	I'm Aoi, also a member of SWAT.
+I05:11:4	I'm Kenta. Nice to meet you.
+I05:11:5	Wait, you... (Isn't that Kentaro?)
+I05:11:6	Huh? What, have I got something on my face?
+I05:11:7	N-no, there's nothing on it... (No way... It is you, isn't it, Kentaro?)
+I05:11:8	Well, good luck to you, too!
+I05:11:9	Oh... thanks. (How weird. I could've sworn that was Kentaro...)
+I05:11:10	Oh, you... You were in that idol swim meet the other day, weren't you?
+I05:11:11	Oh, hello. I'm MISA.
+I05:11:12	You haven't even debuted yet, by the look of you. Showbiz isn't easy. Good luck with that. Tee-hee.
+I05:12:0	You're our new singer now. Don't let Kiryuzaki's newcomers beat you. Do your best.
+I05:12:1	Yes, I'll do my best!
+I05:12:2	You've finally debuted as a singer, Misa! As your manager, I'd better work hard too!
+I05:13:0	Testing, testing, one, two... Get me up... I can do it, 'cause I've got magic power!
+I05:13:1	\nVoice +5  Fame +10\n+5
+I05:13:2	Failed!\nStress +10\nFame -10
+I05:13:3	\nRecording
+I05:14:0	Oh, we meet again. So, are you getting used to this job?
+I05:14:1	Um, well, not yet, not at all...
+I05:14:2	Then you'll have to hang in there! Oh, and Aoi and Kenta from our group send their regards.
+I05:14:3	Okaaay. I'll do my best... ahaha...
+I05:14:4	Oh, I'm almost up. Well, I mean it, good luck out there.
+I05:14:5	Misa, what are you getting all gooey about?!
+I05:14:6	I'm not getting gooey or anything!
+I05:15:0	Oh my, are you new?
+I05:15:1	Oh, hello, nice to meet you. I'm MISA.
+I05:15:2	Are you a singer?
+I05:15:3	Yes, sort of...
+I05:15:4	Now listen, a professional singer mustn't go saying "sort of." Understand?
+I05:15:5	Yes, I'm sorry. I'll be careful.
+I05:15:6	Well, I'm up next. Come and watch me perform, if you like.
+I05:15:7	(Wow, she's so good, and so lovely. So she's a singer-songwriter.)
+I05:16:0	(Brr, it's cold. My hands are freezing.)
+I05:16:1	(Oh... snow... What's everyone at school doing now? All alone on Christmas Eve...)
+I05:17:0	Happy New Year! If I keep this spinning, a big round of applause, please!
+I05:17:1	Whoa, whoa, whoa...
+I05:17:2	Haaaah!!!
+I05:17:3	Step right up! If this boy turns into a fine little critter, a big hand, please!!
+I05:17:4	\nExpression +20\nFame +20
+I05:18:0	Soji Okita, Captain of the First Unit, Shinsengumi! I have good reason to take your life!
+I05:18:1	So eager to die, are you?
+I05:18:2	No more talk!!
+I05:18:3	Success!\nExpression +10\nFame +20
+I05:18:4	Failed!\nStress +10\nFame -15
+I05:18:5	\nPeriod Drama
+I05:19:0	Huh? Saori-sensei?
+I05:19:1	What are you talking about? I'm an enka singer!
+I05:19:2	What, an enka singer?
+I05:19:3	That's right. I am a bona fide enka singer!
+I05:19:4	But you look exactly like a teacher I know.
+I05:19:5	Oh, that's my cue.
+I05:19:6	Um, wait... (What is going on?)
+I05:20:0	To-night, to-night... (Um, what comes next...)
+I05:20:1	Success!\nExpression +10\nFame +20
+I05:20:2	Failed!\nStress +10\nFame -15
+I05:20:3	\nMusical
+I05:21:0	Say, you... What are you spacing out about?
+I05:21:1	Huh? Me?
+I05:21:2	This business is eat or be eaten. If you're not always aiming higher, you'll never survive!
+I05:21:3	Is it really like that?
+I05:21:4	Of course it is. Don't be so naive! In the end, you can only trust yourself. Never lean on anyone!
+I05:21:5	You can only trust yourself?
+I05:21:6	That's right. So I'm going to claw my way up on my own! Today, and every day after!
+I05:21:7	(Nothing but your own strength... That sounds awfully lonely.)
+I05:22:0	How do you do. You're a newcomer, I take it?
+I05:22:1	Yes, I'm MISA, a new idol from Kusunoki Productions!
+I05:22:2	I see. Such lovely spirit. I quite approve.
+I05:22:3	Yes, thank you very much.
+I05:22:4	Tell me, does show business suit your character?
+I05:22:5	Well, I don't really know yet.
+I05:22:6	I suppose not. But no matter. You too will come to know this world, little by little.
+I05:22:7	I see...
+I05:22:8	However, no careless words or conduct in my presence, if you please. Is that understood?
+I05:22:9	Y-yes. (This lady might actually be really scary...)
+I05:23:0	Oh! I'm Police Chief for a Day this afternoon. No time to change, so... secret weapon time!
+I05:23:1	Hello, I'm MISA, your police chief for the day. I look forward to working with you.
+I05:23:2	Now then, for MISA, our police chief for a day... salute!!
+I05:23:3	(Heh heh. That looked good!)
+I05:23:4	\nAffection +5  Charm +5\nFame +15
+I05:23:5	Failed!\nStress +5\nFame -5
+I05:23:6	\nPolice Chief for a Day
+I05:24:0	So you're the new idol from Kusunoki Productions?
+I05:24:1	Yes, I'm MISA. I look forward to working with you.
+I05:24:2	I trust you know this business has no use for the incompetent. On my jobs, the useless get cut!
+I05:24:3	C-cut...
+I05:24:4	And if this business doesn't suit you, quit at once. The half-hearted sort are an eyesore.
+I05:24:5	(This guy really doesn't pull his punches.)
+I05:25:0	Here's this week's Top Ranking! Who's at number one?!
+I05:25:1	She shot up the charts in just two weeks, our dream girl... Shima Ibara! "One Summer Love!"
+I05:26:0	Popular idol Shima Ibara's CD sales have at last topped 5 million copies!
+I05:26:1	And today we have a special treat: we'll be speaking with her directly, live from the scene.
+I05:26:2	Ibara-san! Your CD has just topped 5 million copies. Your thoughts, please!
+I05:26:3	Oh, I just sang the way I liked, that's all.
+I05:26:4	Well, that really was short! And that was our report, live from the scene!
+I05:27:0	Shima-san, you've been picked to star in the new drama series. Would you say a few words?
+I05:27:1	Well... naturally! Tee-hee.
+I05:28:0	There are rumors about you and Yo-kun of the group SWAT. What's the truth?!
+I05:28:1	No comment!
+I05:29:0	(I'm just so tired of all this...)
+I05:29:1	(Maybe I just wasn't cut out to be an idol...)
+I05:29:2	Heeey, Misa. What are you doing out here?
+I05:29:3	Oh, Philim... I... I've kind of lost the confidence to go on being an idol.
+I05:29:4	But Misa, you've only got four months left on our deal. Do it your way, with all you've got!
+I05:29:5	But... Yeah, you're right. Just four more months! I'll give it my very best! Thank you, Philim.
+I05:29:6	No need to thank me. I'm MISA's manager, after all!
+I05:29:7	Oh, right, I forgot... Ahahaha!
+I05:29:8	Dahahaha!
+I05:30:0	Here's this week's Top Ranking! Who's at number one?!
+I05:30:1	Debuting at number one, the super idol we've all been waiting for! MISA, with "Realize Tomorrow!"
+I05:31:0	It's all thanks to you, my fans, that I'm on this stage today. I'll sing for you with all my heart!
+I05:31:1	\nVoice +10  Rhythm +10\nFame +25
+I05:31:2	Failed!\nStress +10\nFame -20
+I05:31:3	\nLive Concert
+I05:32:0	...Who are you?
+I05:32:1	Who am I? I'm a new idol, MISA.
+I05:32:2	...MISA?
+I05:32:3	That's right, MISA. (She may be a child actress, but in showbiz that still makes her my senior.)
+I05:32:4	Hmm, weird.
+I05:32:5	Weird? (What a thing to say!)
+I05:32:6	Oh, I've got to go. Bye-bye! Good luck to you too, big sis!
+I05:32:7	O-okay... (Aw, she's actually a pretty nice kid. Hehe.)
+I05:33:0	It's moist, but never sticky. So natural. Why not try MISA's magic lipstick, too?
+I05:33:1	Success!\nCharm +10\nFame +25
+I05:33:2	Failed!\nStress +10\nFame -20
+I05:33:3	\nLipstick Commercial
+I05:34:0	I'm Renzo Kiryuzaki, of Kiryuzaki Productions. I want you in my agency!
+I05:34:1	No, thank you. Kusunoki Productions is taking good care of me.
+I05:34:2	Then how much would it take to get you to come?
+I05:34:3	How much? I'm not going to move somewhere else for money.
+I05:34:4	100 million yen a year. Well? How about 100 million?
+I05:34:5	No, I'm sorry, but I'm...
+I05:34:6	I see. Hmph. You'll regret this one of these days.
+I05:35:0	Yoji-san... I... I've always... I... you... ohh...
+I05:35:1	Thank you... Misako-san...
+I05:35:2	(For Yoji, with little time left, and Misako, who'd bared her heart, it was a fleeting joy.)
+I05:35:3	Success!\nExpression +5  Fame +25\nIntellect +5  Dexterity +5
+I05:35:4	Failed!\nStress +10\nFame -20
+I05:35:5	\nTV Drama
+I05:36:0	Mega-popular idol MISA's CD sales have at last topped 10 million copies!
+I05:36:1	And today we have a special treat: we'll be speaking with her directly, live from the scene.
+I05:36:2	MISA-san! Your CD has just topped 10 million copies. Your thoughts, please!
+I05:36:3	Yes, it's all thanks to everyone who's always cheering me on!
+I05:36:4	Aww, what a sweet thing to say! And that was our report, live from the scene!
+I05:37:0	No one can stop me now. And you're next...
+I05:37:1	\nExpression +5  Charm +5\nFame +25  Stamina +5
+I05:37:2	Failed!\nStress +10\nFame -20
+I05:37:3	\nMovie
+I05:38:0	Your tiredness just melts away! Bath Number One bath salts! Shake well, then soak it up!
+I05:38:1	\nCharm +10  Expression +10\nFame +30
+I05:38:2	Failed!\nStress +10\nFame -20
+I05:38:3	\nBath Salts Commercial
+I05:39:0	Everyone... so many of you came to cheer me on... Thank you! But now I must say goodbye...
+I05:39:1	Everyone, please listen. With today's concert, I, the idol MISA, am retiring from show business.
+I05:39:2	Thank you so much, everyone! I'll never forget this day as long as I live! Goodbye...
+I05:39:3	\nFame +50
+I05:40:0	No way... You're the idol MISA? And everyone just thought it stood for something...
+I05:40:1	For me, it did... Yes, Kentaro, I was MISA. You're the one person I never wanted to find out...
+I05:40:2	Wait... Misa... Please don't go...
+I05:40:3	I'm sorry... Kentaro... Goodbye...
+I05:40:4	After that concert, they say, MISA left the human world and became Queen of the Magic Kingdom.
+I05:40:5	Yet even now she lives on deep in people's hearts, and in time, they say, she became a legend.
+I05:40:6	......
+I05:40:7	Hm?
+I05:41:0	Oh!
+I05:41:1	Haruko... Kentaro...
+I05:41:2	(So my days as the idol MISA are over, and Ibara-san came back to school, too. I do miss it a little...)
+I05:41:3	(No one ever knew it was me. They all thought MISA stood for something... For me, it did.)
+I05:42:0	Tsugumi & Hitaki here! Good day, one and all! Hoo boy, is it ever hot up on these rooftops!
+I05:42:1	Scorching, I tell ya! And still I can't believe this many folks turned out!
+I05:42:2	And today we've got a bonus guest, a bunny! Come on, Bunny, say a little hello to the folks!
+I05:42:3	Hello... I'm Bunny. Hoo boy... is it ever hot...
+I05:42:4	Well I never, this bunny talks just like us!
+I05:42:5	But standing out here in a costume in this blasted heat, Bunny, that's no laughing matter!
+I05:42:6	No laughing matter at all.
+I05:42:7	Later, the idol MISA left showbiz. Now, they say, she roams the land as a street performer.
+I05:42:8	Step right up! I'll now turn this man into a squirrel!
+I05:42:9	There! A fine squirrel!
+I05:42:10	(Oh, brother. Should we really be using magic on something like this?)
+I05:43:0	Which job for this month?
+I05:43:1	Take this job\nLook for another job
+I05:43:2	No other jobs.
+I05:43:3	Rooftop Mascot Show\nNeeds: Expression, Stamina
+I05:43:4	Radio Show Host\nNeeds: Intellect, Voice
+I05:43:5	Anime Voice-Over\nNeeds: Voice, Dexterity
+I05:43:6	Superhero Show\nNeeds: Expression, Stamina
+I05:43:7	Recording\nNeeds: Voice, Fame
+I05:43:8	Period Drama\nNeeds: Expression, Dexterity
+I05:43:9	Musical\nNeeds: Expression, Voice
+I05:43:10	Police Chief for a Day\nNeeds: Charm, Curiosity
+I05:43:11	Live Concert\nNeeds: Voice, Rhythm
+I05:43:12	Lipstick Commercial\nNeeds: Expression, Charm
+I05:43:13	TV Drama\nNeeds: Expression, Charm
+I05:43:14	Movie\nNeeds: Expression, Dexterity
+I05:43:15	Bath Salts Commercial\nNeeds: Expression, Charm

@@ -1,0 +1,50 @@
+id	en
+exe:040100	Face
+exe:040108	Mouth
+exe:040112	Eyes
+exe:04011c	Blink
+exe:040124	Open
+exe:04012c	Half
+exe:040134	Closed
+exe:04013c	STOP
+exe:040146	PLAY
+exe:040150	NO XA
+exe:04015c	A DISC
+exe:04016a	B DISC
+exe:040178	Y
+exe:04017c	M
+exe:040180	D
+exe:040184	Spring
+exe:040188	Summer
+exe:04018c	Autumn
+exe:040190	Winter
+exe:040194	Sun
+exe:040198	Mon
+exe:04019c	Tue
+exe:0401a0	Wed
+exe:0401a4	Thu
+exe:0401a8	Fri
+exe:0401ac	Sat
+exe:0401b0	Off
+exe:0401b8	Stress
+exe:0401c2	Stamina
+exe:0401c8	Magic
+exe:0401ce	Dexterity
+exe:0401d4	Intellect
+exe:0401da	Charm
+exe:0401e0	Curiosity
+exe:0401e8	Affection
+exe:0401ee	Expression
+exe:0401f6	Justice
+exe:0401fe	Passion
+exe:040204	Yo Affinity
+exe:04020e	Kentaro Affinity
+exe:04021c	Aoi Affinity
+exe:040226	Affinity
+exe:04022e	Fame
+exe:040234	Voice
+exe:04023a	Rhythm
+exe:040244	Luck
+exe:04024a	Morals
+exe:040252	Pride
+exe:04025c	Money

@@ -1,0 +1,63 @@
+id	en
+exe:05bbf8	Choose an action
+exe:05bc10	Is this okay?
+exe:05bc28	Okay!
+exe:05bc34	No!
+exe:05bc3c	Not enough MP
+exe:05bc50	Can't use it
+exe:05bc60	Misa can't move!
+exe:05bc78	Misa's DEF up!
+exe:05bc90	Misa's ATK up!
+exe:05bca8	Mojiria's DEF up!
+exe:05bcc4	Labouk's ATK up!
+exe:05bce0	Misa takes
+exe:05bce8	 no damage!
+exe:05bd00	 damage!
+exe:05bd14	 is defending
+exe:05bd24	 attacks!
+exe:05bd30	 hits 
+exe:05bd34	 takes
+exe:05bd38	 no damage!
+exe:05bd54	 damage!
+exe:05bd68	Got it!
+exe:05bd78	Eeek!
+exe:05bd88	Whoa!
+exe:05bd94	Waaaaah!
+exe:05bda8	
+exe:05bdac	
+exe:05bdb0	
+exe:05bdb4	
+exe:05bdb8	
+exe:05bdbc	
+exe:05bdc0	
+exe:05bdc4	
+exe:05bdc8	
+exe:05bdcc	
+exe:05bdd0	
+exe:05bdd4	
+exe:05bdd8	
+exe:05bddc	
+exe:05bde0	Defend
+exe:05bde8	Defend  No MP
+exe:05be04	Magical Attack
+exe:05be18	Attack  No MP
+exe:05be38	Starlight Arrow
+exe:05be4c	Attack  MP 20
+exe:05be68	Fairy Wind
+exe:05be7c	Attack  MP 40
+exe:05be98	Explode
+exe:05bea8	Attack  MP 60
+exe:05bec4	Alpha Final
+exe:05bed8	Attack  MP 60
+exe:05bef4	Soul Reviver
+exe:05bf08	Drain HP  MP 80
+exe:05bf28	Saint Flare
+exe:05bf38	Attack  MP 100
+exe:05bf54	White Rose Fragrance
+exe:05bf70	DEF up  MP 60
+exe:05bf8c	Heartful Splash
+exe:05bfa4	ATK up  MP 30
+exe:05bfc0	Lightning Blade
+exe:05bfd8	Attack  MP 80
+exe:05bff4	Charming Princess
+exe:05c00c	Attack  MP 90

@@ -1,0 +1,38 @@
+id	en
+exe:03ff70	Event
+exe:03ff7e	Battle
+exe:03ff8c	Ending
+exe:03ff9a	Command
+exe:03ffa8	SD Anime
+exe:03ffb6	Picture
+exe:03ffc4	Backdrop
+exe:03ffd2	Character
+exe:03ffe0	Q Screen
+exe:03ffee	BGM
+exe:03fffc	SE
+exe:04000a	XA
+exe:040018	Color Bars
+exe:040028	Test
+exe:040032	Params
+exe:040040	IVFG
+exe:04004c	GVFG
+exe:040058	Params
+exe:040064	Result
+exe:04006c	Win
+exe:040072	Lose
+exe:040078	Scenario
+exe:040082	Command
+exe:04008c	Subcommand
+exe:04009a	None
+exe:0400a6	Success/Fail
+exe:0400b2	Weekday/Off
+exe:0400be	Success
+exe:0400c4	Fail
+exe:0400ca	Weekday
+exe:0400d0	Day Off
+exe:0400d6	Season
+exe:0400dc	Spring
+exe:0400e0	Summer
+exe:0400e4	Autumn
+exe:0400e8	Winter
+exe:0400ec	Off

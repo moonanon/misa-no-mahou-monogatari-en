@@ -1,0 +1,13 @@
+id	en
+exe:059450	Cursor starts on the last item you chose
+exe:059478	Cursor always starts on the same item
+exe:05949e	Sound output in stereo
+exe:0594b8	Sound output in mono
+exe:0594d2	Voices on
+exe:0594e2	Voices off
+exe:0594f4	Set the window color
+exe:05950a	Reset settings to default
+exe:05951e	(Press X to open this setting)
+exe:05953c	(Press X to confirm)
+exe:059550	(Press O to leave Settings)
+exe:059572	Adjust the screen position
