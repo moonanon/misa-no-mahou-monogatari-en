@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Build the patched disc(s) from the originals in roms/.
 
-    /usr/bin/python3 -I tools/build.py [--english | --bugfix | --both] [--text DIR] [--fallback FILE.json] [--disc 1]
+    /usr/bin/python3 -I tools/build.py [--english | --bugfix | --both] [--no-movies] [--text DIR] [--fallback FILE.json] [--disc 1]
 
 --english (the default) inserts the translation; --bugfix applies only Patch B (tools/bugfix.py) and keeps the
-Japanese; --both does both.
+Japanese; --both does both. --no-movies leaves the original movies on the disc (for a patch file, which must not carry them).
 
 Text comes from the fill-in files in src/text/ (tools/text/sheets.py); an empty `en` stays Japanese. --text reads
 another folder of the same files; --fallback fills empty rows from a JSON file {id: {"en": ...}} for test builds
@@ -390,7 +390,7 @@ def move_sectors(exe: bytes, file_index: int, moved: dict[int, tuple[int, int]])
 
 
 def build_disc(index: int, name: str, want_md5: str, size: int, exe_name: str, dump: dict, en: dict[str, str],
-               mode: str, report: checks.Report) -> list[Path]:
+               mode: str, report: checks.Report, movies: bool = True) -> list[Path]:
     orig_bin = REPO / 'roms' / f'{name}.bin'
     orig_cue = REPO / 'roms' / f'{name}.cue'
     if not orig_bin.exists() or not orig_cue.exists():
@@ -424,11 +424,11 @@ def build_disc(index: int, name: str, want_md5: str, size: int, exe_name: str, d
             new = english_gfx.apply(arch, data)
             if new != data:
                 disc.replace(f'WCW/{arch}', new)
-        redrawn = movie.sectors(disc)
+        redrawn = movie.sectors(disc) if movies else {}
         for lba, raw in redrawn.items():
             disc.f.seek(lba * 2352)
             disc.f.write(raw)
-        print(f'    movies: {len(redrawn)} sectors with English lettering')
+        print(f'    movies: {len(redrawn)} sectors in English' if movies else '    movies: left as they were')
     ledger.step('event sector tables', exe, report)
     if mode in ('bugfix', 'both', 'both-names'):
         exe = bugfix.apply(exe)
@@ -467,11 +467,11 @@ def build_disc(index: int, name: str, want_md5: str, size: int, exe_name: str, d
     return outputs
 
 
-def one_disc(index: int, dump: dict, en: dict[str, str], mode: str, report: checks.Report) -> tuple[list[Path], checks.Report]:
+def one_disc(index: int, dump: dict, en: dict[str, str], mode: str, report: checks.Report, movies: bool) -> tuple[list[Path], checks.Report]:
     """A disc in its own process: the text's faults go in with `report`, this disc's own counts come out."""
     report = copy.copy(report)
     report.counts = {}
-    return build_disc(index, *DISCS[index], dump, en, mode, report), report
+    return build_disc(index, *DISCS[index], dump, en, mode, report, movies), report
 
 
 def main() -> None:
@@ -482,6 +482,7 @@ def main() -> None:
     which = ap.add_mutually_exclusive_group()
     for m in MODES:
         which.add_argument(f'--{m}', dest='mode', action='store_const', const=m)
+    ap.add_argument('--no-movies', action='store_true', help='leave the original movies on the discs')
     ap.add_argument('--stress', action='store_true', help='build from tools/text/stress.py dummy English; report, never stop')
     ap.add_argument('--accept', metavar='REASON', help='write the current problems and counts to known-problems.json')
     ap.set_defaults(mode='english')
@@ -510,7 +511,7 @@ def main() -> None:
         text_checks(dump, en, report)
     outputs = []
     with ProcessPoolExecutor(len(DISCS)) as pool:
-        jobs = [pool.submit(one_disc, i, dump, en, a.mode, report) for i in range(len(DISCS)) if a.disc in (None, i + 1)]
+        jobs = [pool.submit(one_disc, i, dump, en, a.mode, report, not a.no_movies) for i in range(len(DISCS)) if a.disc in (None, i + 1)]
         for job in jobs:
             paths, part = job.result()
             outputs += paths

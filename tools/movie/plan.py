@@ -1,5 +1,7 @@
 """What changes in each movie: shot by shot, the frames it needs and the frames it returns."""
+import captions
 import shots
+import subtitles
 
 # (first frame to read, last, function of {number: picture} -> {number: new picture})
 CINZEL, ROUND, SERIF = 'CinzelDecorative-Black.ttf', 'Fredoka.ttf', 'CrimsonPro-Bold.ttf'
@@ -26,3 +28,7 @@ MOVIES = {
         (280, 347, lambda f: shots.ticker(f, 295, 347, 346, (49, 151, 283, 174), 'Spanish Princess Kidnapped!', 17.5, 168, 44, 4.65)),
     ],
 }
+for _name in captions.SPEECH:        # the frames that only get a subtitle
+    _shots = MOVIES.setdefault(_name, [])
+    _taken = {n for first, last, _ in _shots for n in range(first, last + 1)}
+    _shots += [(first, last, lambda f: {}) for first, last in subtitles.runs(_name, _taken)]

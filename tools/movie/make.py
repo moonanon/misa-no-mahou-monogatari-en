@@ -1,5 +1,5 @@
 #!/usr/bin/python3
-"""English lettering in the movies: redraws the frames plan.py names, from the player's own disc, and hands back the
+"""English in the movies, lettering and subtitles: redraws the frames plan.py names, from the player's own disc, and hands back the
 changed sectors. Nothing is remuxed: same sectors, same frame sizes in sectors, same audio.
 
     make.sectors(iso)      # for the build: {sector number on the disc: its 2352 bytes}
@@ -24,8 +24,24 @@ sys.path.append(site.getusersitepackages())     # numpy and OpenCV (-I leaves th
 import mdec  # noqa: E402
 import pixels  # noqa: E402
 import plan  # noqa: E402
+import subtitles  # noqa: E402
 
-CODE = [*sorted(HERE.glob('*.py')), REPO / 'tools/gfx/draw.py', REPO / 'tools/gfx/signs.py', *sorted((REPO / 'src/font').glob('*.ttf'))]
+CODE = [*(p for p in sorted(HERE.glob('*.py')) if p.name != 'captions.py'),     # each movie's own lines are hashed with its frames
+        REPO / 'tools/gfx/draw.py', REPO / 'tools/gfx/signs.py', *sorted((REPO / 'src/font').glob('*.ttf'))]
+
+
+def fit(quant: int, blocks: list, old, new, room: int) -> bytes:
+    """The new frame in its room: only the changed blocks anew, or where that is too much all of it, in the smallest step."""
+    try:
+        return pixels.encode(quant, blocks, old, new, room)
+    except ValueError:
+        pass
+    for step in range(quant + 1, 64):
+        try:
+            return pixels.encode(step, blocks, new + 99, new, room)
+        except ValueError:
+            continue
+    raise ValueError(f'does not fit in {room} bytes')
 
 
 def shot(name: str, index: int, given: dict[int, tuple]) -> dict[int, bytes]:
@@ -38,11 +54,14 @@ def shot(name: str, index: int, given: dict[int, tuple]) -> dict[int, bytes]:
         data, _, w, h = given[n]
         coded[n] = mdec.parse(data, w * h // 256 * 6)
         frames[n] = pixels.decode(*coded[n], w, h)
-    return {n: pixels.encode(*coded[n], frames[n], new, given[n][1]) for n, new in make(frames).items()}
+    new = make(frames)
+    for n in subtitles.frames(name) & frames.keys():
+        new[n] = subtitles.on(name, n, new.get(n, frames[n]))
+    return {n: fit(*coded[n], frames[n], picture, given[n][1]) for n, picture in new.items()}
 
 
 def cached(name: str, index: int, given: dict, code: bytes) -> dict[int, bytes]:
-    key = hashlib.md5(code + f'{name}:{index}'.encode() + b''.join(given[n][0] for n in sorted(given))).hexdigest()
+    key = hashlib.md5(code + f'{name}:{index}:{subtitles.captions.SPEECH.get(name)}'.encode() + b''.join(given[n][0] for n in sorted(given))).hexdigest()
     path = CACHE / f'{Path(name).stem}-{index}-{key}.bin'
     if path.exists():
         raw, out, at = path.read_bytes(), {}, 0

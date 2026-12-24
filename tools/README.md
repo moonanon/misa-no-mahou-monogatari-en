@@ -11,5 +11,6 @@ to run it.
 - `emu/catalog.py`: import, name and screenshot the user's PCSX-Redux save slots.
 - `emu/lrhost.py`: headless libretro host for a second emulator (SwanStation, Beetle PSX, PCSX ReARMed).
 - `build.py`: builds the English discs into `build/` (`--bugfix`, `--both` for the other versions).
-- `patch.py`: makes a patch file for every version and disc in `dist/`, and proves each one.
+- `compare.py`: checks that the discs with the fixes differ from the ones without only in the fixes.
+- `movie/`: the movies' English lettering (`plan.py`, `shots.py`) and subtitles (`captions.py`).
 - `emu/playall.py`: plays every kind of screen, or every event, and reports text that was not translated or does not fit.

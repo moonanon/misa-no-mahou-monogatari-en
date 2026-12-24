@@ -6,9 +6,10 @@ This is an English translation of *Misa no Mahou Monogatari*, a magical-girl rai
 PlayStation in Japan on February 26, 1998. It never had an official English release.
 
 This repository holds the translation's source: the build tools, the patch code and the English script (`src/text/`). It
-does not contain the game, and no patch file is released: you build the English discs from **your own copy**.
+does not contain the game. BPS patches are available in
+[releases](https://github.com/moonanon/misa-no-mahou-monogatari-en/releases).
 
-There are two independent versions, which can be built on their own or together:
+There are two independent versions, which can be used on their own or together:
 
 - **English:** the translation.
 - **Bugfix:** fixes the original game's worst bug, which locks you out of the best endings of the Justice Heroine story
@@ -18,8 +19,9 @@ The English text is a **Persona-style localization** with honorifics: the settin
 Kanbara, Haruko Sakairi), and -san, -kun, -chan, -senpai and -sensei stay. It is a localization, not a word-for-word
 translation: natural English, each character's own voice, keeping the meaning, jokes and tone of the Japanese.
 
-**Status: v0.9.** The whole script is translated and inserted, with a variable-width font. The menus, battles, calendar,
-pictures, signs, staff roll and the lettering in the movies are in English too.
+**Status: v1.0.** The whole script is translated and inserted, with a variable-width font. The menus, battles, calendar,
+pictures, signs and staff roll are in English too, and so are the movies: their lettering is redrawn, and the speech and the
+opening song have subtitles.
 
 # About the Game
 
@@ -123,13 +125,32 @@ well you play.
 The bugfix lowers the two requirements to 200 and 150. That means the best ending needs every point of Justice in the game,
 and the other good one leaves some room.
 
+## Applying the patch
+
+You'll need your own dumps of both discs (the sizes and md5s are under [Requirements](#requirements)) and a BPS patcher like
+[Flips](https://github.com/Alcaro/Flips). Pick the version you want from the
+[latest release](https://github.com/moonanon/misa-no-mahou-monogatari-en/releases/latest):
+
+| Patch | What you get |
+| --- | --- |
+| `misa-en-disc1.bps`, `misa-en-disc2.bps` | The English translation |
+| `misa-bugfix-disc1.bps`, `misa-bugfix-disc2.bps` | The Japanese game with [the bugfix](#the-bugfix) |
+| `misa-en-bugfix-disc1.bps`, `misa-en-bugfix-disc2.bps` | Both |
+
+Open the disc 1 patch in Flips, pick your disc 1 `.bin`, and do the same for disc 2. Each patch goes on the original disc, so
+don't put one on top of another. Then copy the original `.cue` files and change the file name inside each to the patched `.bin`.
+If Flips says the patch isn't intended for your file, you've got a different version of the game or a bad dump.
+
+The patches leave the movies as they are in the Japanese game. For the ones with English lettering and subtitles, you'll have to
+build the discs yourself, as described below.
+
 ## Requirements
 
 - Python 3.10 to 3.13 and the packages in [`requirements.txt`](requirements.txt): `pip install -r requirements.txt`. Newer
   versions work too, but redraw the pictures a little differently, so the checksums below won't match.
 - A dump of *Misa no Mahou Monogatari (Japan) (Disc 1) (Shokai Genteiban)* as bin/cue, one MODE2/2352 data track, 661,168,368 bytes, md5 `de4b88c964e98fe83c6b492e9027fcf2`.
 - A dump of *Misa no Mahou Monogatari (Japan) (Disc 2)* as bin/cue, one MODE2/2352 data track, 681,452,016 bytes, md5 `29fdc571665928afc321f3c02bdbdf58`.
-- LLVM (`llvm-mc` and `llvm-objcopy`) for the build, and `xdelta3` for patch files.
+- LLVM (`llvm-mc` and `llvm-objcopy`) for the build.
 - PCSX-Redux and a PS1 BIOS for the headless driver (optional; see `tools/emu/README.md`).
 
 ## Building
@@ -142,15 +163,16 @@ Copy the discs' `.cue` and `.bin` files into `roms/`, keeping the original names
     .venv/bin/python tools/build.py
 
 This writes the English version of both discs to `build/`. For the others, add `--bugfix` (Japanese text, bugs fixed) or `--both`
-(English and the fixes). The lettering in the movies is redrawn from your own discs the first time and kept in `build/movie/cache/`.
-The whole build takes a few minutes and about 2 GB of disk space.
+(English and the fixes). The movies are redrawn from your own discs the first time you build, and the finished frames are kept in
+`build/movie/cache/` so that later builds go faster. If you'd rather leave the movies in Japanese, add `--no-movies`. The whole
+build takes a few minutes and about 2 GB of disk space.
 
-The English discs of v0.9 should come out as:
+The English discs of v1.0 should come out as:
 
 | Disc | md5 |
 | --- | --- |
-| Disc 1 | `e203d8c5c4ecf170d3adea0d249c9627` |
-| Disc 2 | `dc0ce446cef372a0e4375f7016fc5c47` |
+| Disc 1 | `457105bac1bca99d7db580081cc1e906` |
+| Disc 2 | `6360b7e1b8b6ea687e1f78b2427873d5` |
 
 ### Optional: localized spell names
 
@@ -170,20 +192,11 @@ The game's spell names are English words written in katakana. However, their lit
 
     .venv/bin/python tools/build.py --english-names      # or --both-names, with the bugfix
 
-## Making patch files
-
-No patch file is released, but you can make your own: `.venv/bin/python tools/patch.py` writes an `.xdelta`
-file for each version and disc to `dist/`. A patch always goes on the **original** disc, never on a patched one; for English and the fixes together, use the "English + Bugfix" file. Do it for each disc:
-
-    xdelta3 -d -B 67108864 -s "original.bin" "the patch.xdelta" "patched.bin"
-
-Then copy the original `.cue` file and change the file name inside it to the patched `.bin`.
-
 ## Known issues
 
 - **Not tested on a real console.** The game, the movies with English lettering and the swapped buttons have been checked in
   emulators only (the movies in PCSX-Redux, Beetle PSX and PCSX ReARMed).
-- Speech in the movies has no subtitles.
+- The patches don't include the English lettering and subtitles in the movies, so you'll need to build from source if you want those.
 - The elementary school gym shirts read "HUNAN", a slip in the original art. The school is Honan, as the middle school
   shirts have it.
 - The readings of some staff names in the credits are guesses.
